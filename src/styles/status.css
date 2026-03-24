@@ -1,0 +1,103 @@
+.status-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f3ff 0%, #fef3c7 100%);
+  padding: 1rem;
+}
+
+.status-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 3rem 2.5rem;
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.12);
+  border: 1px solid var(--border);
+}
+
+.status-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto 1.5rem;
+}
+
+.status-icon.pending {
+  background: var(--accent-light);
+  border: 2px solid var(--accent);
+}
+
+.status-icon.rejected {
+  background: #fef2f2;
+  border: 2px solid #fca5a5;
+  color: var(--error);
+}
+
+.status-card h2 {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.status-card p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.status-email {
+  background: var(--primary-light);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-size: 0.88rem !important;
+  color: var(--primary) !important;
+}
+
+.status-email strong {
+  color: var(--primary);
+}
+
+.status-note {
+  font-size: 0.85rem !important;
+  color: var(--text-secondary);
+  background: var(--bg-page);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-top: 0.5rem;
+}
+
+.status-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.btn-signout {
+  width: 100%;
+  padding: 0.85rem;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 1.5rem;
+}
+
+.btn-signout:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}

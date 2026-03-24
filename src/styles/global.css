@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #7c3aed;
+  --primary-hover: #6d28d9;
+  --primary-light: #ede9fe;
+  --accent: #f59e0b;
+  --accent-hover: #d97706;
+  --accent-light: #fef3c7;
+  --bg-page: #f5f3ff;
+  --bg-card: #ffffff;
+  --text-primary: #1e1b2e;
+  --text-secondary: #6b7280;
+  --border: #e5e0f8;
+  --error: #dc2626;
+  --error-bg: #fef2f2;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
